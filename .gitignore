@@ -1,0 +1,6 @@
+# Les bases SQLite contiennent des noms et des scores de stagiaires : jamais dans Git.
+mainframe-data/*
+!mainframe-data/.gitkeep
+*.sqlite
+*.sqlite.*
+.DS_Store

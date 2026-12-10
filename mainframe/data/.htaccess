@@ -1,0 +1,2 @@
+# La base de données ne doit jamais être téléchargeable.
+Require all denied

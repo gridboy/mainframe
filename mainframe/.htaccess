@@ -1,0 +1,6 @@
+# Tout passe en HTTPS : des noms, des scores et un mot de passe circulent.
+RewriteEngine On
+RewriteCond %{SERVER_PORT} 80
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+Options -Indexes
